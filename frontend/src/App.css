@@ -1,0 +1,159 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #101827;
+  color: #f5f7fb;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  background: #4f8cff;
+  color: white;
+  font-weight: 700;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button.secondary {
+  background: #64748b;
+}
+
+button.danger {
+  background: #ef4444;
+}
+
+.app {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+  padding: 32px 0;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 42px;
+}
+
+header p {
+  color: #cbd5e1;
+}
+
+.game-form,
+.list-section {
+  background: #182338;
+  border: 1px solid #263449;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.game-form h2,
+.list-section h2 {
+  margin-top: 0;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #dbeafe;
+  font-weight: 700;
+}
+
+input {
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 12px;
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+input:focus {
+  outline: 2px solid #4f8cff;
+}
+
+.form-buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+}
+
+.message {
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+.success {
+  background: #14532d;
+  color: #dcfce7;
+}
+
+.error {
+  background: #7f1d1d;
+  color: #fee2e2;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 14px;
+  border-bottom: 1px solid #334155;
+  text-align: left;
+}
+
+th {
+  color: #93c5fd;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.empty-text {
+  color: #cbd5e1;
+}
+
+@media (max-width: 800px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+}
