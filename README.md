@@ -2,40 +2,6 @@
 
 Full-stack CRUD rakendus mängukollektsiooni haldamiseks.
 
-## Funktsioonid
-
-- Mängude kuvamine
-- Uue mängu lisamine
-- Mängu muutmine
-- Mängu kustutamine
-- Sisendi valideerimine
-- Veateadete ja õnnestumise teadete kuvamine
-- Andmed salvestatakse SQL Server andmebaasi
-
-## Tehnoloogiad
-
-- C#
-- ASP.NET Core Web API
-- Entity Framework Core
-- SQL Server
-- React
-- TypeScript
-- Axios
-
-## Andmebaasi tabel
-
-Tabel: `Games`
-
-Väljad:
-
-- Id
-- Title
-- Genre
-- Platform
-- ReleaseYear
-- Rating
-- Price
-
 ## Käivitamine
 
 ### Backend
@@ -46,7 +12,7 @@ Mine backend kausta:
 cd backend
 dotnet restore
 dotnet run
-```
+````
 
 Backend töötab aadressil:
 
@@ -84,13 +50,7 @@ http://localhost:5173
 backend/appsettings.json
 ```
 
-Vaikimisi connection string:
-
-```txt
-Server=localhost;Database=GameCollectionDb;Trusted_Connection=True;TrustServerCertificate=True;
-```
-
-Kui kasutad SQL Server Expressi, võid muuta selle näiteks nii:
+Kui kasutad SQL Server Expressi, peab connection string olema:
 
 ```txt
 Server=localhost\\SQLEXPRESS;Database=GameCollectionDb;Trusted_Connection=True;TrustServerCertificate=True;
@@ -104,18 +64,4 @@ GET /api/games/{id}
 POST /api/games
 PUT /api/games/{id}
 DELETE /api/games/{id}
-```
-
-## Git commitide näited
-
-```txt
-Initial project setup
-Create Game model
-Add database context
-Add CRUD API endpoints
-Add React game list
-Add create and edit form
-Add delete functionality
-Add validation messages
-Update README
 ```
